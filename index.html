@@ -1,0 +1,325 @@
+1. Login Form
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Form</title>
+</head>
+<body>
+
+<h2>Login</h2>
+<form>
+Username: <input type="text"><br><br>
+Password: <input type="password"><br><br>
+<input type="submit" value="Login">
+</form>
+
+</body>
+</html>
+
+2. Registration Form
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration</title>
+</head>
+<body>
+
+<h2>Register</h2>
+<form>
+Name: <input type="text"><br><br>
+Email: <input type="email"><br><br>
+Password: <input type="password"><br><br>
+Confirm Password: <input type="password"><br><br>
+<input type="submit" value="Register">
+</form>
+
+</body>
+</html>
+
+3. Checkbox Form
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkbox</title>
+</head>
+<body>
+
+<form>
+<input type="checkbox"> I agree to terms<br><br>
+<input type="submit">
+</form>
+
+</body>
+</html>
+
+4. Timetable
+<!DOCTYPE html>
+<html>
+<head>
+<title>Timetable</title>
+</head>
+<body>
+
+<table border="1">
+<tr>
+<th>Time</th>
+<th>Work</th>
+</tr>
+
+<tr><td>9 AM</td><td>Start</td></tr>
+<tr><td>10 AM</td><td>Meeting</td></tr>
+<tr><td>11 AM</td><td>Work</td></tr>
+<tr><td>12 PM</td><td>Lunch</td></tr>
+<tr><td>1 PM</td><td>Call</td></tr>
+<tr><td>2 PM</td><td>Development</td></tr>
+<tr><td>3 PM</td><td>Testing</td></tr>
+<tr><td>4 PM</td><td>Docs</td></tr>
+<tr><td>5 PM</td><td>End</td></tr>
+
+</table>
+
+</body>
+</html>
+
+5. Lists
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lists</title>
+</head>
+<body>
+
+<ol>
+<li>Item 1</li>
+<li>Item 2</li>
+<li>Item 3</li>
+</ol>
+
+<ul>
+<li>A</li>
+<li>B</li>
+<li>C</li>
+</ul>
+
+</body>
+</html>
+
+✅ CSS PRACTICALS (FULL STRUCTURE)
+6. Styled Form
+<!DOCTYPE html>
+<html>
+<head>
+<title>Styled Form</title>
+
+<style>
+form {
+border: 2px solid black;
+padding: 20px;
+background: lightblue;
+}
+input {
+padding: 5px;
+}
+</style>
+
+</head>
+<body>
+
+<form>
+Name: <input type="text"><br><br>
+Email: <input type="email"><br><br>
+<input type="submit">
+</form>
+
+</body>
+</html>
+
+7. Product Card
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product</title>
+
+<style>
+.card {
+border: 1px solid gray;
+width: 200px;
+text-align: center;
+padding: 10px;
+}
+button {
+background: orange;
+color: white;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+<img src="https://via.placeholder.com/150"><br>
+<h3>Product</h3>
+<p>₹100</p>
+<button>Add</button>
+</div>
+
+</body>
+</html>
+
+8. Style h2
+<!DOCTYPE html>
+<html>
+<head>
+<title>Style h2</title>
+
+<style>
+h2 {
+color: blue;
+text-align: center;
+}
+</style>
+
+</head>
+<body>
+
+<h2>Hello</h2>
+<h2>World</h2>
+
+</body>
+</html>
+
+9. Styled List
+<!DOCTYPE html>
+<html>
+<head>
+<title>Styled List</title>
+
+<style>
+li {
+color: red;
+padding: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<ol>
+<li>Item 1</li>
+<li>Item 2</li>
+</ol>
+
+</body>
+</html>
+
+10. Navbar
+<!DOCTYPE html>
+<html>
+<head>
+<title>Navbar</title>
+
+<style>
+nav {
+background: black;
+padding: 10px;
+}
+nav a {
+color: white;
+margin: 10px;
+text-decoration: none;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</body>
+</html>
+
+✅ JAVASCRIPT (FULL STRUCTURE)
+11. Calculator
+<!DOCTYPE html>
+<html>
+<head>
+<title>Calculator</title>
+</head>
+<body>
+
+<input id="n1">
+<input id="n2"><br><br>
+
+<button onclick="add()">Add</button>
+
+<p id="res"></p>
+
+<script>
+function add(){
+res.innerText = Number(n1.value) + Number(n2.value);
+}
+</script>
+
+</body>
+</html>
+
+12. To-Do
+<!DOCTYPE html>
+<html>
+<head>
+<title>To Do</title>
+</head>
+<body>
+
+<input id="task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function addTask(){
+let li = document.createElement("li");
+li.innerText = task.value;
+list.appendChild(li);
+}
+</script>
+
+</body>
+</html>
+
+13. Countdown Timer
+<!DOCTYPE html>
+<html>
+<head>
+<title>Timer</title>
+</head>
+<body>
+
+<input id="time">
+<button onclick="start()">Start</button>
+
+<p id="display"></p>
+
+<script>
+function start(){
+let t = document.getElementById("time").value * 60;
+let d = document.getElementById("display");
+
+let i = setInterval(()=>{
+d.innerText = t + " sec";
+t--;
+
+if(t < 0){
+clearInterval(i);
+alert("Time up");
+}
+},1000);
+}
+</script>
+
+</body>
+</html>
